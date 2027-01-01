@@ -13,7 +13,7 @@
 <h3>PROJETOS NOVOS</h3>
 
 <a href="https://github.com/kanieskiwebstudio/gnome-color-panel">
-  <img width="762" alt="Painel de Cores GNOME" src="assets/card-painel-de-cores.jpg">
+  <img width="762" alt="Painel de Cores GNOME" src="assets/card-painel-de-cores-v2.jpg">
 </a>
 
 <p><sub>App open source para ajustar as cores de cada monitor no Linux.<br>
