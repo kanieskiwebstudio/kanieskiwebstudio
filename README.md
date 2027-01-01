@@ -11,7 +11,7 @@
 <br><br><br>
 
 <a href="https://github.com/kanieskiwebstudio/gnome-color-panel">
-  <img width="762" alt="Painel de Cores GNOME" src="assets/painel-de-cores-gnome.jpg">
+  <img width="762" alt="Painel de Cores GNOME" src="assets/card-painel-de-cores.jpg">
 </a>
 
 <br><br>
